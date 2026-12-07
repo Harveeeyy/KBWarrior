@@ -13,7 +13,7 @@ git init
 git add .
 git commit -m "KBWarrior 1.1.0"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/kbwarrior.git
+git remote add origin https://github.com/Harveeeyy/KBWarrior.git
 git push -u origin main
 git tag v1.1.0
 git push origin v1.1.0
@@ -21,12 +21,12 @@ git push origin v1.1.0
 
 3. On GitHub, open **Releases > Draft a new release**, choose the `v1.1.0` tag and
    paste the matching section of `CHANGELOG.md`.
-4. Uncomment `[project.urls]` in `pyproject.toml` and put in your username.
+4. The `[project.urls]` block in `pyproject.toml` already points at the repository.
 
 People can now install straight from GitHub:
 
 ```
-pip install git+https://github.com/YOUR-USERNAME/kbwarrior
+pip install git+https://github.com/Harveeeyy/KBWarrior
 ```
 
 ## 2. Publish to PyPI (so `pip install kbwarrior` works)

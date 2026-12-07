@@ -24,10 +24,9 @@ dependencies = [
     'windows-curses; sys_platform == "win32"',
 ]
 
-# Fill these in once you have a GitHub repository, then uncomment:
-# [project.urls]
-# Homepage = "https://github.com/YOUR-USERNAME/kbwarrior"
-# Issues = "https://github.com/YOUR-USERNAME/kbwarrior/issues"
+[project.urls]
+Homepage = "https://github.com/Harveeeyy/KBWarrior"
+Issues = "https://github.com/Harveeeyy/KBWarrior/issues"
 
 [project.scripts]
 kbwarrior = "kbwarrior:main"

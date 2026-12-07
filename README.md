@@ -53,8 +53,8 @@ To remove it: `pip uninstall kbwarrior`
 ### Run from source
 
 ```
-git clone https://github.com/YOUR-USERNAME/kbwarrior
-cd kbwarrior
+git clone https://github.com/Harveeeyy/KBWarrior
+cd KBWarrior
 pip install -e .
 kbwarrior
 ```
